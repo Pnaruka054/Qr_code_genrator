@@ -1,0 +1,11 @@
+<% var title='Dashboard' %>
+
+    <div class="bg-white p-6 rounded shadow">
+        <h1 class="text-2xl font-semibold">Welcome, <%= user.name || user.email %> 👋</h1>
+        <p class="mt-2 text-sm text-gray-600">Ye tumhara dashboard hai. Yahan se tum QR links add / manage kar sakte ho
+            (aage implement karenge).</p>
+
+        <div class="mt-6">
+            <a href="/admin/links" class="inline-block bg-green-600 text-white px-4 py-2 rounded">Manage Links</a>
+        </div>
+    </div>
